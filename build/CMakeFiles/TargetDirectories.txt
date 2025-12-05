@@ -1,0 +1,10 @@
+/home/zypher/program/cppNetworking/build/CMakeFiles/server.dir
+/home/zypher/program/cppNetworking/build/CMakeFiles/client.dir
+/home/zypher/program/cppNetworking/build/CMakeFiles/uninstall.dir
+/home/zypher/program/cppNetworking/build/CMakeFiles/test.dir
+/home/zypher/program/cppNetworking/build/CMakeFiles/edit_cache.dir
+/home/zypher/program/cppNetworking/build/CMakeFiles/rebuild_cache.dir
+/home/zypher/program/cppNetworking/build/CMakeFiles/list_install_components.dir
+/home/zypher/program/cppNetworking/build/CMakeFiles/install.dir
+/home/zypher/program/cppNetworking/build/CMakeFiles/install/local.dir
+/home/zypher/program/cppNetworking/build/CMakeFiles/install/strip.dir
